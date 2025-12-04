@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C++ Debug",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "/home/pop/projects/netstat/netstat/net/build/myapp", // путь к исполняемому файлу
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "/home/pop/projects/netstat/netstat/net",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "preLaunchTask": "build" // задача сборки перед дебагом
+        }
+    ]
+}
